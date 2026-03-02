@@ -1,0 +1,18 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore XAMPP logs
+*.log
+
+# Ignore uploads if needed
+public/assets/images/*.tmp
+
+# Ignore local environment configs
+.env
+
+# Ignore vendor if you ever install composer
+vendor/
+
+# Ignore node modules (if ever added)
+node_modules/
